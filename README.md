@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Omkar4140
+- 👋 Hi, I’m Omkar Lokhande
 - 👀 I’m interested in Python,Machine Learning ,coding
 - 🌱 I’m currently pursing MSC AI
 - 💞️ I’m looking to collaborate on projects

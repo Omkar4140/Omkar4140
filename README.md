@@ -27,6 +27,10 @@
 ---
 
 ## 👨‍💻 About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omkar4140/Omkar4140/output/github-snake-dark.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/Omkar4140/Omkar4140/output/github-snake.svg" />
+</picture>
 
 I build **production AI systems**: real-time voice agents, retrieval pipelines and multi-agent automation, taken from research all the way to deployment on AWS.
 M.Sc. in Artificial Intelligence (CGPA **9.27 / 10**), B. K. Birla College, Mumbai. Based in Mumbai, India 🇮🇳

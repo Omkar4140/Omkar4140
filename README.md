@@ -48,7 +48,7 @@ M.Sc. in Artificial Intelligence (CGPA **9.27 / 10**), B. K. Birla College, Mumb
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Omkar4140/BolBill"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Omkar4140&repo=BolBill&theme=tokyonight&hide_border=true" alt="BolBill" /></a>
+### 🛒 [BolBill](https://github.com/Omkar4140/BolBill)
 
 **Voice billing for kirana stores.** Billing, stock and udhaar ledger in Hindi, Marathi and Hinglish. Offline rule-based parser with a Groq LLM fallback for low-confidence input, Sarvam STT/TTS and shareable receipt links.
 
@@ -60,7 +60,7 @@ M.Sc. in Artificial Intelligence (CGPA **9.27 / 10**), B. K. Birla College, Mumb
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/omkar-ai-02/Hisaab_app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=omkar-ai-02&repo=Hisaab_app&theme=tokyonight&hide_border=true" alt="Hisaab" /></a>
+### 🧾 [Hisaab](https://github.com/omkar-ai-02/Hisaab_app)
 
 **Voice wage ledger and rights assistant** (in progress). RLS-secured Postgres + pgvector, hybrid scheme-RAG, React PWA. **98%** tool-selection accuracy on 54 live utterances, 209 ms median LLM latency, rules engine passing 30/30 tests.
 
@@ -74,7 +74,7 @@ M.Sc. in Artificial Intelligence (CGPA **9.27 / 10**), B. K. Birla College, Mumb
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Omkar4140/research-agents-crewai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Omkar4140&repo=research-agents-crewai&theme=tokyonight&hide_border=true" alt="Research Agents" /></a>
+### 🤖 [Research Agents (CrewAI)](https://github.com/Omkar4140/research-agents-crewai)
 
 **3-agent research pipeline** (Researcher, Analyst, Writer) with Pydantic-validated outputs, running Llama-3.3-70B through Groq.
 
@@ -86,7 +86,7 @@ M.Sc. in Artificial Intelligence (CGPA **9.27 / 10**), B. K. Birla College, Mumb
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Omkar4140/traffic_violation_hugging_face_v3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Omkar4140&repo=traffic_violation_hugging_face_v3&theme=tokyonight&hide_border=true" alt="Traffic Violation Detection" /></a>
+### 🚦 [Traffic Violation Detection](https://github.com/Omkar4140/traffic_violation_hugging_face_v3)
 
 **Real-time traffic violation detection**: helmet, red-light and speed violations plus licence-plate OCR through modular YOLOv8 pipelines.
 
@@ -192,19 +192,16 @@ flowchart LR
 
 ## 📊 GitHub activity
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Omkar4140?style=for-the-badge&logo=github&color=0e75b6" alt="Followers" />
+  <img src="https://img.shields.io/github/last-commit/Omkar4140/BolBill?style=for-the-badge&label=BolBill%20last%20commit&color=22c55e" alt="BolBill last commit" />
+  <img src="https://img.shields.io/github/last-commit/omkar-ai-02/Hisaab_app?style=for-the-badge&label=Hisaab%20last%20commit&color=8b5cf6" alt="Hisaab last commit" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omkar4140/Omkar4140/output/github-snake-dark.svg" />
   <img alt="snake" src="https://raw.githubusercontent.com/Omkar4140/Omkar4140/output/github-snake.svg" />
 </picture>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Omkar4140&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkar4140&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Omkar4140&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-</p>
 
 ---
 

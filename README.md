@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Omkar%20Lokhande&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Voice%20AI%20%C2%B7%20RAG%20%C2%B7%20Agents&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="header" />
 
-<a href="https://portfolio-omkar-lokhande.up.railway.app/">
+<a href="[(https://omkar4140.github.io/Portfolio/)]">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+real-time+Voice+AI+agents;Hybrid+RAG+%7C+FAISS+%2B+BM25+%2B+ONNX+rerank;Voice-first+apps+for+India%27s+informal+economy;From+research+to+production+on+AWS" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-omkar-lokhande.up.railway.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omkar4140.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/omkar-l/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkar.lokhande4140@gmail.com)
 ![Open to work](https://img.shields.io/badge/Open_to_work-22C55E?style=for-the-badge)
